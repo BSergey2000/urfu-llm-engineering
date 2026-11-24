@@ -21,6 +21,14 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# Рабочие файлы практики 3
+# Рабочие файлы практик
 p3_work/
 p4_work/
+p5_work/
+p73_work/
+p73_smoke/
+*.sqlite
+
+# Отдельные окружения практик 7.1 и 7.2
+.venv-guards/
+.venv-giskard/
